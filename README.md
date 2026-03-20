@@ -49,49 +49,6 @@ I enjoy designing clean frontend architectures, building reusable UI systems, an
 
 ---
 
-## Featured Projects
-
-### OpsPilot
-**Multi-tenant Admin SaaS Platform**
-
-A production-style Angular application designed to simulate a real-world enterprise admin system.
-
-**Key Features**
-- Role-based access control (RBAC)
-- Multi-tenant architecture
-- Admin dashboards
-- Audit logs
-- Notification center
-- Secure authentication flow
-- Reusable component architecture
-
-**Tech Used**
-Angular, TypeScript, RxJS, NgRx, Node.js, Firebase, AWS
-
----
-
-### Work Order Timeline
-A structured workflow tracking application focused on task visibility, operational flow, and maintainable frontend design.
-
-**Highlights**
-- Timeline-based task tracking
-- Reusable UI components
-- Clean TypeScript structure
-- Real-world operational use case
-
----
-
-### Portfolio Website
-My personal developer portfolio showcasing experience, projects, technical skills, and professional background.
-
-**Highlights**
-- Responsive design
-- Clear project presentation
-- Professional profile branding
-- GitHub Pages deployment
-
----
-
 ## What I'm Learning
 
 I’m currently focused on improving in these areas:
@@ -101,16 +58,6 @@ I’m currently focused on improving in these areas:
 - Backend integration and API design
 - Cloud deployment workflows
 - AI tools for developer productivity
-
----
-
-## Career Focus
-
-I’m working toward:
-- Building strong interview-ready projects
-- Creating a better GitHub portfolio
-- Writing cleaner, scalable frontend code
-- Growing into a stronger Senior Frontend Engineer / Full Stack-capable developer
 
 ---
 
